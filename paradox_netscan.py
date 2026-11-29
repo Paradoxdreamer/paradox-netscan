@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Paradox NetScan v5.0 — professional network discovery interface."""
+"""Paradox NetScan v5.1 — professional recon + attack workspace."""
 
 from __future__ import annotations
 
@@ -12,7 +12,7 @@ from paradox.ui import APP_VERSION, main
 def cli() -> None:
     parser = argparse.ArgumentParser(
         prog="paradox-netscan",
-        description="Professional interface for authorized network discovery and service assessment.",
+        description="Professional network discovery, assessment, and attack framework.",
     )
     parser.add_argument("--version", action="version", version=f"Paradox NetScan {APP_VERSION}")
     parser.parse_args()
